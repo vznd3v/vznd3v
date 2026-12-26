@@ -24,7 +24,7 @@ I enjoy exploring technologies, building tools, designing software architectures
 ![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=flat&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
-
+![TanStack](https://img.shields.io/badge/TanStack-FF4154?logo=reactquery&logoColor=white)
 ---
 
 ## 🛠 Areas of Interest
