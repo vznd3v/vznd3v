@@ -1,16 +1,19 @@
 # 👋 I’m **niceware**
 
-I build **open-source AI systems** — custom agent harnesses, fine-tuned models, and production pipelines.  
-My focus: **practical, scalable, and transparent AI** using the latest open-source stacks.
+I build **software, developer tools, and AI-powered systems**.  
+My interests span **web development, software engineering, Python applications, and AI infrastructure**.
+
+I enjoy exploring technologies, building tools, designing software architectures, and creating practical solutions through code.
 
 ---
 
-## ⚡ Core Skills
+## ⚡ Tech Stack & Tools
 
 ![Python](https://img.shields.io/badge/Python-black?logo=python)
-![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-3776AB?style=flat&logo=python&logoColor=white)
-![uv](https://img.shields.io/badge/uv-%23DE5FE9.svg?style=flat&logo=uv&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
+![uv](https://img.shields.io/badge/uv-%23DE5FE9.svg?style=flat&logo=uv&logoColor=white)
+![Pydantic AI](https://img.shields.io/badge/Pydantic%20AI-3776AB?style=flat&logo=python&logoColor=white)
 ![Vercel AI SDK](https://img.shields.io/badge/Vercel%20AI%20SDK-000000?logo=vercel&logoColor=white)
 ![Mastra](https://img.shields.io/badge/Mastra-000000?style=flat&logo=typescript&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
@@ -19,29 +22,34 @@ My focus: **practical, scalable, and transparent AI** using the latest open-sour
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/opencode-%23000000.svg?style=flat&logo=opencode&logoColor=ffffff)
 ![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=flat&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)
 
 ---
 
-## 🛠 Focus Areas
+## 🛠 Areas of Interest
 
-- **Custom Harnesses**: I build my own agent runtimes and orchestration layers, no black boxes  
-- **Fine-Tuning**: LoRA, QLoRA, full fine-tune on open models (Llama, Mistral, etc.)  
-- **Pipelines**: Data → Training → Evaluation → Deployment, fully automated  
-- **RAG Systems**: Semantic search + knowledge integration, built from scratch or with Pydantic AI  
-- **Open Source**: I contribute, build, and share everything I can
+- **Web Development**: Modern web applications, frontend architectures, APIs, and backend systems.
+- **Software Engineering**: Software architecture, system design, application development, and scalable infrastructure.
+- **Developer Tools**: CLI applications, developer utilities, automation, runtimes, and tools that improve developer workflows.
+- **Python Development**: Software applications, scripting, data processing, automation, and computational tools.
+- **AI Systems & Agents**: Custom agent runtimes, orchestration, tool calling, RAG, and autonomous workflows.
+- **Machine Learning**: Model fine-tuning, LoRA, QLoRA, inference, evaluation, and open-source models.
+- **Open Source**: Building, experimenting with, and sharing software and tools.
 
 ---
 
 ## 🌟 Philosophy
 
-> **AI should be open, reproducible, and useful.**  
-> I focus on **minimal dependencies**, **maximum clarity**, and **real-world impact**.
+> **Build useful software. Understand how things work. Keep exploring.**
+
+I value **clean architecture, minimal dependencies, reproducibility, and technical transparency**.
+
+I enjoy working across the software stack, from low-level tooling to user-facing applications and intelligent systems.
 
 ---
 
-## 📬 Let’s Connect
+## 📬 Let's Connect
 
 **Discord**: vzn.d3v
 
